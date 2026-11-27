@@ -1,0 +1,265 @@
+{
+  "id": "blue-ribbon",
+  "label": "浅蓝花结",
+  "styleBaseline": "silver-wolf-refined-dynamics",
+  "template": "silver-wolf",
+  "reference": {
+    "source": "用户提供的单张坐姿照片",
+    "sha256": "d27f2e173c94b9284f6c23c17172b3236ea1d16e3a920e96c0dbfd69f4b88b70",
+    "inferred": [
+      "背面延续浅蓝碎花吊带",
+      "画外小腿及浅色平底鞋按 Q 版比例补齐",
+      "胸前小吊坠是按请求补入的设计"
+    ]
+  },
+  "identityFeatures": [
+    "偏中分黑发、右肩前侧马尾",
+    "浅色大蝴蝶结",
+    "浅蓝碎花吊带连体衣、蕾丝弧领、细肩带",
+    "胸前小吊坠"
+  ],
+  "partStructure": [
+    {
+      "part": "侧马尾",
+      "attachment": "右侧低扎点",
+      "motion": "轻量限幅摆动"
+    },
+    {
+      "part": "吊带衣",
+      "attachment": "肩带与骨盆",
+      "motion": "下摆前片随髋腿"
+    },
+    {
+      "part": "胸前吊坠",
+      "attachment": "领边门襟下",
+      "motion": "独立限幅摆动"
+    }
+  ],
+  "revisionState": {
+    "schemaVersion": 1,
+    "currentModel": "output/blue-ribbon-rigged.glb",
+    "adoptedModel": null,
+    "requirements": [
+      {
+        "id": "reference",
+        "status": "active",
+        "text": "同一角色先静态三视图，再复用苔汐全部预设。"
+      }
+    ],
+    "decisions": [],
+    "openIssues": [],
+    "lastCheck": {
+      "static": "正、侧、背来自完全相同的交付静态 GLB",
+      "dynamic": "Edge 验证六段骨骼动画入口、餐桌阅读、保持坐姿与起身、跑动和跳下/掉落入口",
+      "numeric": "检查落座双脚、桌沿、手与菜单、脸和侧马尾间隙，以及吊坠与发尾回弹"
+    }
+  },
+  "iteration": {
+    "changed": [],
+    "preserved": [],
+    "affected": []
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "verified"
+  },
+  "expressions": {
+    "template": "v5-eight-neutral-blink",
+    "default": "Normal",
+    "autoBlink": true,
+    "paletteSource": "character/model.mjs palette.iris",
+    "runtime": "character/expressions.mjs",
+    "bakedInGlb": false
+  },
+  "accessories": {
+    "version": 1,
+    "palette": {
+      "silver": "#b7d2ce",
+      "blue": "#6cabc7",
+      "ivory": "#f0f2e6"
+    },
+    "anchors": {
+      "charmAttachment": {
+        "position": [
+          0.086,
+          1.962,
+          0.465
+        ],
+        "bone": "chest",
+        "owner": "Collar",
+        "evidence": "inferred"
+      }
+    },
+    "bones": [
+      {
+        "name": "bob_tip_R",
+        "parent": "head",
+        "position": [
+          -0.746,
+          2.655,
+          0.12
+        ]
+      },
+      {
+        "name": "chest_charm",
+        "parent": "chest",
+        "position": [
+          0.086,
+          1.962,
+          0.465
+        ]
+      }
+    ],
+    "dynamics": [
+      {
+        "bone": "bob_tip_R",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "stiffness": 136,
+        "damping": 22,
+        "maxAngle": 0.043
+      },
+      {
+        "bone": "chest_charm",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "stiffness": 102,
+        "damping": 15,
+        "maxAngle": 0.11
+      }
+    ],
+    "parts": [
+      {
+        "id": "CharmLoop",
+        "kind": "plate",
+        "geometry": {
+          "center": [
+            0.086,
+            1.961,
+            0.465
+          ],
+          "size": [
+            0.03,
+            0.075,
+            0.024
+          ]
+        },
+        "color": "silver",
+        "shapeMode": "rigid",
+        "motionMode": "follow",
+        "binding": {
+          "bone": "chest"
+        },
+        "attachments": [
+          {
+            "anchor": "charmAttachment",
+            "at": [
+              0.086,
+              1.962,
+              0.465
+            ]
+          }
+        ],
+        "priority": "identity",
+        "evidence": "inferred"
+      },
+      {
+        "id": "ChestCharm",
+        "kind": "plate",
+        "geometry": {
+          "center": [
+            0.086,
+            1.886,
+            0.481
+          ],
+          "size": [
+            0.092,
+            0.105,
+            0.036
+          ]
+        },
+        "color": "blue",
+        "shapeMode": "rigid",
+        "motionMode": "secondary",
+        "binding": {
+          "bone": "chest_charm"
+        },
+        "priority": "identity",
+        "evidence": "inferred"
+      },
+      {
+        "id": "CharmInset",
+        "kind": "plate",
+        "geometry": {
+          "center": [
+            0.086,
+            1.886,
+            0.506
+          ],
+          "size": [
+            0.044,
+            0.043,
+            0.016
+          ]
+        },
+        "color": "ivory",
+        "shapeMode": "rigid",
+        "motionMode": "follow",
+        "binding": {
+          "bone": "chest_charm"
+        },
+        "priority": "detail",
+        "evidence": "inferred"
+      }
+    ]
+  },
+  "sleeveDesign": "review-reference",
+  "dynamics": {
+    "mode": "lightweight",
+    "selected": [
+      "长侧马尾",
+      "领口小吊坠"
+    ],
+    "bakedClips": [
+      "Idle",
+      "Rig_Test",
+      "Read_Menu",
+      "Sit_Down",
+      "Sit_Read_Menu",
+      "Dine_Read_Menu"
+    ],
+    "runtimeUnbaked": [
+      "八表情与眨眼",
+      "侧马尾和胸前挂件的限幅弹簧",
+      "转头、原地跑动、跳下和掉落演示",
+      "菜单、餐桌和凳子的显示与挂点"
+    ]
+  },
+  "limitations": [
+    "后背、鞋履和挂件属于推定或补充设计。",
+    "角色使用顶点色。",
+    "道具、表情和额外物理在专用预览运行。"
+  ],
+  "scopeReview": {
+    "kept": [
+      "侧马尾、浅色发结、碎花吊带衣轮廓、领口花边和胸前挂件"
+    ],
+    "excluded": [
+      "参考照片的桌椅背景"
+    ],
+    "explicitlyRequestedProps": [
+      "胸前挂件",
+      "苔汐预设的餐桌与菜单"
+    ]
+  },
+  "observedDynamicMeshes": [
+    "Bob_R",
+    "Acc_ChestCharm"
+  ]
+}

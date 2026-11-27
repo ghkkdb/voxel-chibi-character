@@ -2,8 +2,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {installAccessorySupport} from './accessory-scaffold.mjs';
-const [target,id,label,port='4192',mode,...extra]=process.argv.slice(2),template='silver-wolf',preview=mode==='--preview';
-if(!target||!id||!label||!/^[a-z][a-z0-9-]*$/.test(id)||!/^\d+$/.test(port)||+port<1024||+port>65535||(mode!==undefined&&!preview)||extra.length)throw Error('Usage: scaffold.mjs <new-project> <slug> <display-name> [port 1024..65535] [--preview]');
+import {installMenuActions} from './menu-scaffold.mjs';
+const [target,id,label,port='4192',mode,...extra]=process.argv.slice(2),template='silver-wolf',preview=mode==='--preview',menuActions=mode==='--menu-actions';
+if(!target||!id||!label||!/^[a-z][a-z0-9-]*$/.test(id)||!/^\d+$/.test(port)||+port<1024||+port>65535||(mode!==undefined&&!preview&&!menuActions)||extra.length)throw Error('Usage: scaffold.mjs <new-project> <slug> <display-name> [port 1024..65535] [--preview | --menu-actions]');
 const out=path.resolve(target);if(fs.existsSync(out))throw Error('Target already exists; choose a new directory');
 const src=fileURLToPath(new URL('../assets/silver-wolf-refined-dynamics/',import.meta.url));
 fs.mkdirSync(path.join(out,'character'),{recursive:true});
@@ -19,6 +20,7 @@ for(const f of fs.readdirSync(src).filter(f=>f.endsWith('.mjs')||f.endsWith('.ht
 }
 fs.writeFileSync(path.join(out,'package.json'),JSON.stringify({name:id+'-voxel',private:true,type:'module',scripts:{build:preview?'node character/export.mjs':'node character/export.mjs && node character/rig-export.mjs', 'test:expressions':'node character/test-expressions.mjs',start:'node character/server.mjs'},dependencies:{three:'0.180.0'}},null,2));
 installAccessorySupport(out);
+if(menuActions)installMenuActions(out);
 // A single source template works locally or in a downloaded Drive skill folder.
 // Bundle only the Three.js modules used by this workflow; no network install needed.
 fs.cpSync(fileURLToPath(new URL('../assets/dependencies/three/',import.meta.url)),path.join(out,'node_modules/three'),{recursive:true});

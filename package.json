@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "build:moss": "node scripts/build-moss.mjs",
+    "build:rose": "node scripts/build-moss.mjs rose-coat",
+    "build:blue-ribbon": "node scripts/build-moss.mjs blue-ribbon",
     "test": "node scripts/verify-examples.mjs",
     "test:accessories": "node --test skills/voxel-chibi-character/assets/accessory-kit/test-accessory-kit.mjs && node scripts/verify-accessories.mjs"
   },

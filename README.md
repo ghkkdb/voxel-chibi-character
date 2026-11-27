@@ -2,6 +2,16 @@
 
 一组给 AI 编码助手（Codex 等支持 skill 的环境）使用的技能包：把一张角色图变成 Q 版四视图设定，再做成带骨骼、表情和头发/配件动态的低面数体素风 GLB 模型，并附可离线打开的 Three.js 预览页。
 
+## 可运行示例
+
+| 角色 | 文件与使用说明 | 重新构建 |
+| --- | --- | --- |
+| 苔汐 · Moss | [模型与离线预览](examples/moss-courier/README.md) | `npm run build:moss` |
+| 粉绒外套 | [模型、三视图与离线预览](examples/rose-coat/README.md) | `npm run build:rose` |
+| 浅蓝花结 | [模型、三视图与离线预览](examples/blue-ribbon/README.md) | `npm run build:blue-ribbon` |
+
+示例包含静态 GLB、骨骼 GLB 和可离线打开的专用预览。共用预设包含站立看菜单、坐下、坐下看菜单和双人餐桌边看菜单。正式脚手架加 `--menu-actions` 可为新角色接入这套动作及预览道具。[动作复用说明](skills/voxel-chibi-character/references/menu-actions.md)
+
 ## 这是什么
 
 | 你想做的事 | 用哪个技能 | 产出 |

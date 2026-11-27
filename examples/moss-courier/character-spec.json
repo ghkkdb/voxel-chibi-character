@@ -1,0 +1,436 @@
+{
+  "id": "moss-courier",
+  "label": "苔汐 · Moss",
+  "styleBaseline": "silver-wolf-refined-dynamics",
+  "template": "silver-wolf",
+  "reference": {
+    "file": "design/reference.png",
+    "sha256": "80056cfa03a8dfb7121156f97f404ed6a3b1addecee2ebe856719311d63b21df",
+    "source": "Original concept generated with built-in ImageGen"
+  },
+  "identityFeatures": [
+    "chin-length stepped teal bob",
+    "amber eyes",
+    "cream diamond clip",
+    "marigold cropped jacket with two flap pockets",
+    "dark teal shorts, gloves and cream-soled boots",
+    "two staggered seafoam scarf ends"
+  ],
+  "partStructure": [
+    {
+      "part": "bob",
+      "attachment": "head cap",
+      "motion": "short weighted ends with bounded angular springs"
+    },
+    {
+      "part": "scarf",
+      "attachment": "back of the collar",
+      "motion": "two joints per tail, independent bounded pitch"
+    },
+    {
+      "part": "pockets",
+      "attachment": "jacket front",
+      "motion": "fixed to chest"
+    }
+  ],
+  "revisionState": {
+    "schemaVersion": 1,
+    "currentModel": "output/moss-courier-rigged.glb",
+    "adoptedModel": null,
+    "requirements": [
+      {
+        "id": "moss-original",
+        "status": "active",
+        "text": "Create an original dynamic example based on the generated design."
+      }
+    ],
+    "decisions": [],
+    "openIssues": [],
+    "lastCheck": null
+  },
+  "iteration": {
+    "changed": [],
+    "preserved": [],
+    "affected": []
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "built"
+  },
+  "expressions": {
+    "template": "v5-eight-neutral-blink",
+    "default": "Normal",
+    "autoBlink": true,
+    "paletteSource": "character/model.mjs palette.iris",
+    "runtime": "character/expressions.mjs",
+    "bakedInGlb": false
+  },
+  "accessories": {
+    "version": 1,
+    "palette": {
+      "scarfLight": "#83b6a8",
+      "scarfShade": "#659d90"
+    },
+    "anchors": {
+      "scarf_seam_L": {
+        "position": [
+          0.14,
+          2.335,
+          -0.36
+        ],
+        "bone": "chest",
+        "owner": "Collar",
+        "evidence": "observed"
+      },
+      "scarf_seam_R": {
+        "position": [
+          -0.14,
+          2.335,
+          -0.36
+        ],
+        "bone": "chest",
+        "owner": "Collar",
+        "evidence": "observed"
+      }
+    },
+    "bones": [
+      {
+        "name": "bob_tip_L",
+        "parent": "head",
+        "position": [
+          0.46,
+          2.78,
+          -0.31
+        ]
+      },
+      {
+        "name": "scarf_L_1",
+        "parent": "chest",
+        "position": [
+          0.16,
+          2.19,
+          -0.407
+        ]
+      },
+      {
+        "name": "scarf_L_2",
+        "parent": "scarf_L_1",
+        "position": [
+          0.195,
+          1.89,
+          -0.445
+        ]
+      },
+      {
+        "name": "bob_tip_R",
+        "parent": "head",
+        "position": [
+          -0.46,
+          2.78,
+          -0.31
+        ]
+      },
+      {
+        "name": "scarf_R_1",
+        "parent": "chest",
+        "position": [
+          -0.16,
+          2.19,
+          -0.407
+        ]
+      },
+      {
+        "name": "scarf_R_2",
+        "parent": "scarf_R_1",
+        "position": [
+          -0.195,
+          1.89,
+          -0.445
+        ]
+      }
+    ],
+    "dynamics": [
+      {
+        "bone": "bob_tip_L",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "stiffness": 125,
+        "damping": 20,
+        "maxAngle": 0.065
+      },
+      {
+        "bone": "scarf_L_1",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "stiffness": 68,
+        "damping": 10,
+        "maxAngle": 0.16
+      },
+      {
+        "bone": "scarf_L_2",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "stiffness": 52,
+        "damping": 9,
+        "maxAngle": 0.16
+      },
+      {
+        "bone": "bob_tip_R",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "stiffness": 125,
+        "damping": 20,
+        "maxAngle": 0.065
+      },
+      {
+        "bone": "scarf_R_1",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "stiffness": 68,
+        "damping": 10,
+        "maxAngle": 0.16
+      },
+      {
+        "bone": "scarf_R_2",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "stiffness": 52,
+        "damping": 9,
+        "maxAngle": 0.16
+      }
+    ],
+    "parts": [
+      {
+        "id": "Scarf_L",
+        "kind": "strap",
+        "geometry": {
+          "points": [
+            [
+              0.14,
+              2.335,
+              -0.36
+            ],
+            [
+              0.16,
+              2.19,
+              -0.407
+            ],
+            [
+              0.195,
+              1.89,
+              -0.445
+            ],
+            [
+              0.235,
+              1.44,
+              -0.535
+            ],
+            [
+              0.275,
+              1.21,
+              -0.57
+            ]
+          ],
+          "width": 0.204,
+          "thickness": 0.048,
+          "step": 0.088,
+          "widthAxis": [
+            1,
+            0,
+            0
+          ]
+        },
+        "color": "scarfLight",
+        "shapeMode": "deformable",
+        "motionMode": "secondary",
+        "binding": {
+          "stations": [
+            {
+              "t": 0,
+              "bone": "chest"
+            },
+            {
+              "t": 0.1,
+              "bone": "chest"
+            },
+            {
+              "t": 0.23,
+              "bone": "scarf_L_1"
+            },
+            {
+              "t": 0.48,
+              "bone": "scarf_L_1"
+            },
+            {
+              "t": 0.72,
+              "bone": "scarf_L_2"
+            },
+            {
+              "t": 1,
+              "bone": "scarf_L_2"
+            }
+          ]
+        },
+        "attachments": [
+          {
+            "anchor": "scarf_seam_L",
+            "at": [
+              0.14,
+              2.335,
+              -0.36
+            ]
+          }
+        ],
+        "priority": "identity",
+        "evidence": "observed"
+      },
+      {
+        "id": "Scarf_R",
+        "kind": "strap",
+        "geometry": {
+          "points": [
+            [
+              -0.14,
+              2.335,
+              -0.36
+            ],
+            [
+              -0.16,
+              2.19,
+              -0.407
+            ],
+            [
+              -0.195,
+              1.89,
+              -0.445
+            ],
+            [
+              -0.235,
+              1.6,
+              -0.535
+            ],
+            [
+              -0.275,
+              1.37,
+              -0.57
+            ]
+          ],
+          "width": 0.204,
+          "thickness": 0.048,
+          "step": 0.088,
+          "widthAxis": [
+            1,
+            0,
+            0
+          ]
+        },
+        "color": "scarfShade",
+        "shapeMode": "deformable",
+        "motionMode": "secondary",
+        "binding": {
+          "stations": [
+            {
+              "t": 0,
+              "bone": "chest"
+            },
+            {
+              "t": 0.1,
+              "bone": "chest"
+            },
+            {
+              "t": 0.23,
+              "bone": "scarf_R_1"
+            },
+            {
+              "t": 0.48,
+              "bone": "scarf_R_1"
+            },
+            {
+              "t": 0.72,
+              "bone": "scarf_R_2"
+            },
+            {
+              "t": 1,
+              "bone": "scarf_R_2"
+            }
+          ]
+        },
+        "attachments": [
+          {
+            "anchor": "scarf_seam_R",
+            "at": [
+              -0.14,
+              2.335,
+              -0.36
+            ]
+          }
+        ],
+        "priority": "identity",
+        "evidence": "observed"
+      }
+    ]
+  },
+  "sleeveDesign": "review-reference",
+  "dynamics": {
+    "mode": "lightweight",
+    "selected": [
+      "bob tips",
+      "scarf tails"
+    ],
+    "bakedClips": [
+      "Idle",
+      "Rig_Test",
+      "Read_Menu",
+      "Sit_Down",
+      "Sit_Read_Menu",
+      "Dine_Read_Menu"
+    ],
+    "runtimeUnbaked": [
+      "bob tips",
+      "scarf tails",
+      "eight expressions",
+      "blink",
+      "in-place run demo",
+      "preview menu and stool props"
+    ]
+  },
+  "limitations": [
+    "Secondary motion and expressions run in Three.js.",
+    "Bounded springs have no full mesh collision solver.",
+    "Fine reference seams and finger grooves use simplified block shapes."
+  ],
+  "scopeReview": {
+    "kept": [
+      "chin-length stepped teal bob",
+      "amber eyes",
+      "cream diamond clip",
+      "marigold cropped jacket with two flap pockets",
+      "dark teal shorts, gloves and cream-soled boots",
+      "two staggered seafoam scarf ends"
+    ],
+    "excluded": [
+      "handheld props",
+      "animal features",
+      "mouth line"
+    ],
+    "explicitlyRequestedProps": []
+  }
+}
