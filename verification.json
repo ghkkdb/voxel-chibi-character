@@ -42,7 +42,7 @@
       "pass": true
     }
   ],
-  "scaffold": ".smoke/1795586270066/renamed",
-  "lab": ".smoke/1795586270066/lab",
+  "scaffold": ".smoke/1795952495337/renamed",
+  "lab": ".smoke/1795952495337/lab",
   "scope": "Actual GLB and production physics in Node; browser checked separately. No full self collision or load benchmark."
 }

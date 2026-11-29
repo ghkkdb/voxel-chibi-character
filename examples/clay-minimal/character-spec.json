@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "id": "clay-minimal",
+  "label": "Warm Clay Minimal",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "styleBaseline": "clay-chibi-hunyuan",
+  "renderProfile": "clay-matte",
+  "reference": {
+    "mannequin": "../../styles/clay-chibi/assets/base-mannequin-hunyuan.glb",
+    "master": "../../styles/clay-chibi/assets/base-master.blend",
+    "baseline": "../../styles/clay-chibi/assets/clay-chibi-baseline.json"
+  },
+  "identityFeatures": [
+    "基于混元3D白模母版：无缝头身手脚与清晰露出双耳",
+    "栗棕色贴头雕塑头皮与扁平飘逸碎刘海发束（7片式层次发型）",
+    "豆豆眼带微光泽、曲线弯眉、浅珊瑚腮红与温和微笑弧线（6组Morph变形）",
+    "米白圆领T恤（含立体罗纹领圈与袖口滚边）配鼠尾草绿松弛五分短裤",
+    "奶白卷边短袜与焦糖红棕拼色胶底板鞋（双色材质、平底精准贴地）"
+  ],
+  "palette": {
+    "skin": "#f1d4bd",
+    "hair": "#7c4c34",
+    "tee": "#f4ede1",
+    "collar": "#e5dac8",
+    "shorts": "#6b8478",
+    "sock": "#f6f2ea",
+    "shoe": "#b96b47",
+    "sole": "#ece5d8",
+    "eye": "#2b1e18",
+    "brow": "#5d3b2b",
+    "blush": "#ec9a88",
+    "mouth": "#8b5044"
+  },
+  "scopeReview": {
+    "kept": [
+      "雕塑级混元素体与五指圆手双耳细节",
+      "圆领罗纹T恤与罗纹袖口",
+      "五分短裤",
+      "短袜与焦糖胶底滑板鞋"
+    ],
+    "excluded": [],
+    "explicitlyRequestedProps": [],
+    "basis": "Minimal high-craft designer-toy showcase built directly atop base-mannequin-hunyuan.glb via shell_garment_kit.py."
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "ready-for-blender-build"
+  },
+  "expressions": {
+    "driver": "morph-target",
+    "template": "clay-morph-6key",
+    "default": "Normal",
+    "autoBlink": true,
+    "targetMesh": "Face_Features",
+    "bakedInGlb": true
+  },
+  "dynamics": {
+    "mode": "lightweight",
+    "requiredByDefault": true,
+    "selected": [
+      "hair_back_L",
+      "hair_back_R"
+    ],
+    "omitted": []
+  },
+  "standardPhysics": {
+    "version": 1,
+    "bones": [
+      {
+        "name": "hair_back_L",
+        "stiffness": 95.0,
+        "damping": 14.0,
+        "maxAngle": 0.18
+      },
+      {
+        "name": "hair_back_R",
+        "stiffness": 95.0,
+        "damping": 14.0,
+        "maxAngle": 0.18
+      }
+    ]
+  },
+  "menuActions": false,
+  "limitations": [
+    "Requires Blender 4.2 LTS+ and styles/clay-chibi/assets/base-master.blend to build GLB and turnaround renders.",
+    "Runtime secondary springs driven by core/runtime/standard-physics.mjs."
+  ]
+}

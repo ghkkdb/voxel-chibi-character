@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "id": "clay-retopo-compare",
+  "label": "暖陶工坊少年（AI高模减面重拓扑对比）",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "styleBaseline": "clay-retopo-fitted",
+  "renderProfile": "clay-matte",
+  "reference": {
+    "externalSource": "d:\\Downloads\\20261128214446_0a69e590.glb",
+    "sheet": "../../styles/clay-chibi/assets/style-master.jpg"
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "retopo-comparison"
+  },
+  "expressions": {
+    "driver": "none",
+    "default": "Normal",
+    "autoBlink": false
+  },
+  "dynamics": {
+    "mode": "static",
+    "requiredByDefault": false,
+    "selected": [],
+    "omitted": []
+  },
+  "standardPhysics": null,
+  "limitations": [
+    "Monolithic retopologized mesh from external 998k-tri AI reference; facial expressions and hair separation require subsequent part splitting or blendshapes."
+  ]
+}

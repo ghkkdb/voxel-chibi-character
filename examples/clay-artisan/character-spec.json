@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 2,
+  "id": "clay-artisan",
+  "label": "暖陶工坊少年",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "baseMaster": null,
+  "styleBaseline": "clay-chibi-default",
+  "renderProfile": "clay-matte",
+  "reference": {
+    "sheet": "../../styles/clay-chibi/assets/style-master.jpg",
+    "baseline": "../../styles/clay-chibi/assets/clay-chibi-baseline.json"
+  },
+  "identityFeatures": [
+    "蓬松暖栗棕雕塑感分层短发与微翘顶毛",
+    "豆豆眼、椭圆腮红与温和微笑弧线",
+    "米白卷边袖衬衫配圆润袖口",
+    "橄榄绿前口袋背带围裙与后腰系带蝴蝶结",
+    "卡其七分直筒裤与深棕厚底圆头工装靴"
+  ],
+  "palette": {
+    "skin": "#f4d7c3",
+    "hair": "#8b5336",
+    "shirt": "#f3ead8",
+    "apron": "#8f9853",
+    "pants": "#be9f76",
+    "boot": "#835234",
+    "sole": "#462f24",
+    "eye": "#2d201a",
+    "brow": "#633c29",
+    "blush": "#ee9b8a",
+    "mouth": "#8c4e43"
+  },
+  "scopeReview": {
+    "kept": [
+      "圆领卷边袖衬衫",
+      "前口袋背带围裙与后腰蝴蝶结",
+      "七分裤与厚底工装靴"
+    ],
+    "excluded": [],
+    "explicitlyRequestedProps": [],
+    "basis": "Aligned with clay-chibi style-master.jpg reference turnaround."
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "ready-for-blender-build"
+  },
+  "expressions": {
+    "driver": "morph-target",
+    "template": "clay-morph-6key",
+    "default": "Normal",
+    "autoBlink": true,
+    "targetMesh": "Face_Features",
+    "bakedInGlb": true
+  },
+  "dynamics": {
+    "mode": "lightweight",
+    "requiredByDefault": true,
+    "selected": [
+      "hair_back_L",
+      "hair_back_R",
+      "bow_L",
+      "bow_R"
+    ],
+    "omitted": []
+  },
+  "standardPhysics": {
+    "version": 1,
+    "bones": [
+      {
+        "name": "hair_back_L",
+        "stiffness": 95.0,
+        "damping": 14.0,
+        "maxAngle": 0.18
+      },
+      {
+        "name": "hair_back_R",
+        "stiffness": 95.0,
+        "damping": 14.0,
+        "maxAngle": 0.18
+      },
+      {
+        "name": "bow_L",
+        "stiffness": 70.0,
+        "damping": 10.0,
+        "maxAngle": 0.28,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "name": "bow_R",
+        "stiffness": 70.0,
+        "damping": 10.0,
+        "maxAngle": 0.28,
+        "axis": [
+          1.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "menuActions": false,
+  "limitations": [
+    "Requires Blender 4.2 LTS+ to compile .glb and studio turnaround renders.",
+    "Runtime secondary springs driven by core/runtime/standard-physics.mjs."
+  ]
+}

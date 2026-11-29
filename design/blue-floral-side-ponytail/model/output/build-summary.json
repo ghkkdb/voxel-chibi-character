@@ -1,0 +1,63 @@
+{
+  "id": "blue-floral-side-ponytail",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "mode": "rigged",
+  "usedBaseMaster": true,
+  "staticGlb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\blue-floral-side-ponytail.glb",
+  "renders": {
+    "turnaroundViews": [
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\front.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\back.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\right.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\left.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\three_left.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\three_right.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\top.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\bottom.png"
+    ],
+    "closeupViews": [
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\closeup_face.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\closeup_collar.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\closeup_hands.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\closeup_back_waist.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\closeup_boots.png"
+    ],
+    "turnaroundSheet": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\turnaround-8view.png",
+    "closeupsSheet": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\renders\\closeups-sheet.png"
+  },
+  "riggedGlb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\blue-floral-side-ponytail\\model\\output\\blue-floral-side-ponytail-rigged.glb",
+  "rigInfo": {
+    "bones": [
+      "root",
+      "hips",
+      "spine",
+      "chest",
+      "neck",
+      "head",
+      "hair_ponytail_R",
+      "shoulder.L",
+      "upper_arm.L",
+      "forearm.L",
+      "hand.L",
+      "shoulder.R",
+      "upper_arm.R",
+      "forearm.R",
+      "hand.R",
+      "thigh.L",
+      "shin.L",
+      "foot.L",
+      "thigh.R",
+      "shin.R",
+      "foot.R"
+    ],
+    "boneCount": 21,
+    "vertices": 11965,
+    "maxWeightError": 1.6205012798309326e-07,
+    "clips": [
+      "Idle",
+      "Rig_Test"
+    ],
+    "hipToKnee": 0.10209599999999999
+  }
+}

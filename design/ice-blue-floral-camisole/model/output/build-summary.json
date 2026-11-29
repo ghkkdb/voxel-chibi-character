@@ -1,0 +1,63 @@
+{
+  "id": "ice-blue-floral-camisole",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "mode": "rigged",
+  "usedBaseMaster": true,
+  "staticGlb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\ice-blue-floral-camisole.glb",
+  "renders": {
+    "turnaroundViews": [
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\front.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\back.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\right.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\left.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\three_left.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\three_right.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\top.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\bottom.png"
+    ],
+    "closeupViews": [
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\closeup_face.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\closeup_collar.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\closeup_hands.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\closeup_back_waist.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\closeup_boots.png"
+    ],
+    "turnaroundSheet": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\turnaround-8view.png",
+    "closeupsSheet": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\renders\\closeups-sheet.png"
+  },
+  "riggedGlb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\design\\ice-blue-floral-camisole\\model\\output\\ice-blue-floral-camisole-rigged.glb",
+  "rigInfo": {
+    "bones": [
+      "root",
+      "hips",
+      "spine",
+      "chest",
+      "neck",
+      "head",
+      "hair_ponytail_R",
+      "shoulder.L",
+      "upper_arm.L",
+      "forearm.L",
+      "hand.L",
+      "shoulder.R",
+      "upper_arm.R",
+      "forearm.R",
+      "hand.R",
+      "thigh.L",
+      "shin.L",
+      "foot.L",
+      "thigh.R",
+      "shin.R",
+      "foot.R"
+    ],
+    "boneCount": 21,
+    "vertices": 12231,
+    "maxWeightError": 1.4901161193847656e-07,
+    "clips": [
+      "Idle",
+      "Rig_Test"
+    ],
+    "hipToKnee": 0.10209599999999999
+  }
+}

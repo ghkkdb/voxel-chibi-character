@@ -1,0 +1,4 @@
+interface:
+  display_name: "多风格一体化角色管线"
+  short_description: "原画 → 风格设定图 → blender-bpy/体素 3D 角色 → 契约验收与离线游乐场"
+  default_prompt: "使用 $character-pipeline，根据我的角色图片制作指定风格的 3D 带骨骼角色并打包离线预览。"

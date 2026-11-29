@@ -1,0 +1,62 @@
+{
+  "source": {
+    "path": "D:\\Downloads\\20261128214446_0a69e590.glb",
+    "bytes": 38821712,
+    "boundsMin": [
+      -0.3040200471878052,
+      -0.21735873818397522,
+      0.0
+    ],
+    "boundsMax": [
+      0.3040200471878052,
+      0.21735873818397522,
+      1.1344066858291626
+    ],
+    "size": [
+      0.6080400943756104,
+      0.43471747636795044,
+      1.1344066858291626
+    ],
+    "vertices": 571505,
+    "polygons": 998594,
+    "quads": 0,
+    "triangles": 998594
+  },
+  "decimated": {
+    "glb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-retopo-compare\\output\\decimated-rigged.glb",
+    "bytes": 1073172,
+    "sizeReductionRatio": 36.17,
+    "vertices": 21762,
+    "polygons": 11999,
+    "quads": 0,
+    "triangles": 11999,
+    "skinningMethod": "regional-distance-fallback (Bone heat only weighted 0/21762 vertices)",
+    "bones": 20,
+    "clips": [
+      "Idle",
+      "Rig_Test"
+    ],
+    "seconds": 15.15
+  },
+  "quadRemeshed": {
+    "glb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-retopo-compare\\output\\quad-remeshed-rigged.glb",
+    "blendBase": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-retopo-compare\\output\\clay-retopo-base.blend",
+    "blendBytes": 4394516,
+    "bytes": 1093464,
+    "sizeReductionRatio": 35.5,
+    "remeshMethod": "voxel-decimate-fallback (QuadriFlow did not reach target budget: res={'FINISHED'}, tris=74264)",
+    "vertices": 6002,
+    "polygons": 11500,
+    "quads": 500,
+    "triangles": 12000,
+    "skinningMethod": "ARMATURE_AUTO",
+    "bones": 20,
+    "clips": [
+      "Idle",
+      "Rig_Test"
+    ],
+    "seconds": 7.71
+  },
+  "comparisonSheet": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-retopo-compare\\output\\comparison-sheet.png",
+  "totalSeconds": 30.13
+}

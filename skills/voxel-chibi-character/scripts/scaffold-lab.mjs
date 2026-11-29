@@ -1,5 +1,6 @@
 import fs from 'node:fs';import path from 'node:path';import {fileURLToPath} from 'node:url';
+import {copyDirSync} from './fs-copy.mjs';
 const [target,port='4210']=process.argv.slice(2);if(!target||!/^\d+$/.test(port)||+port<1024||+port>65535)throw Error('Usage: scaffold-lab.mjs <new-directory> [port]');const out=path.resolve(target);if(fs.existsSync(out))throw Error('Target exists');
-const assets=fileURLToPath(new URL('../assets/',import.meta.url));fs.mkdirSync(out,{recursive:true});fs.cpSync(path.join(assets,'model-lab'),path.join(out,'model-lab'),{recursive:true});fs.cpSync(path.join(assets,'silver-wolf-refined-dynamics'),path.join(out,'silver-wolf-dynamics'),{recursive:true});
+const assets=fileURLToPath(new URL('../assets/',import.meta.url));fs.mkdirSync(out,{recursive:true});copyDirSync(path.join(assets,'model-lab'),path.join(out,'model-lab'));copyDirSync(path.join(assets,'silver-wolf-refined-dynamics'),path.join(out,'silver-wolf-dynamics'));
 const server=path.join(out,'model-lab/server.mjs');fs.writeFileSync(server,fs.readFileSync(server,'utf8').replaceAll('4206',port));
 fs.writeFileSync(path.join(out,'package.json'),JSON.stringify({name:'voxel-model-lab',private:true,type:'module',scripts:{start:'node model-lab/server.mjs'},dependencies:{three:'0.180.0'}},null,2));console.log(JSON.stringify({project:out,preview:`http://localhost:${port}/model-lab/index.html`,note:'Two independent SilverWolf instances; import GLB/glTF locally for comparison. Reuse compatible dependencies or npm install, then npm start.'}));

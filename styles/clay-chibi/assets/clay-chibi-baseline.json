@@ -1,0 +1,50 @@
+{
+  "id": "clay-chibi-default",
+  "provenance": {
+    "referenceSheet": "styles/clay-chibi/assets/style-master.jpg",
+    "analyzedRawMeshNote": "Proportions extracted from d:\\Downloads\\20261128214446_0a69e590.glb (998,594 tris raw AI mesh); raw high-poly GLB intentionally excluded from git.",
+    "rawMeshBoundsGltf": {
+      "size": [0.608, 1.1344, 0.4347],
+      "min": [-0.3046, 0.0, -0.2404],
+      "max": [0.3034, 1.1344, 0.1944]
+    }
+  },
+  "height": 1.1344,
+  "headBodyRatio": 2.55,
+  "aPoseDeg": 38.0,
+  "legXRatio": 0.072,
+  "ankleRatio": 0.08,
+  "kneeRatio": 0.185,
+  "hipRatio": 0.27,
+  "waistRatio": 0.42,
+  "chestRatio": 0.49,
+  "shoulderRatio": 0.54,
+  "neckRatio": 0.59,
+  "headJointRatio": 0.62,
+  "headCenterRatio": 0.785,
+  "headWidthRatio": 0.35,
+  "headDepthRatio": 0.34,
+  "shoulderXRatio": 0.115,
+  "upperArmRatio": 0.105,
+  "forearmRatio": 0.10,
+  "handRatio": 0.055,
+  "defaultPalette": {
+    "skin": "#f4d7c3",
+    "hair": "#8b5336",
+    "shirt": "#f3ead8",
+    "apron": "#8f9853",
+    "pants": "#be9f76",
+    "boot": "#835234",
+    "sole": "#462f24",
+    "eye": "#2d201a",
+    "brow": "#633c29",
+    "blush": "#ee9b8a",
+    "mouth": "#8c4e43"
+  },
+  "materialDefaults": {
+    "roughnessRange": [0.72, 0.85],
+    "metallic": 0.0,
+    "subsurface": 0.04,
+    "specular": 0.24
+  }
+}

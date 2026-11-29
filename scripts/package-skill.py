@@ -2,7 +2,7 @@
 from pathlib import Path
 import argparse, hashlib, json, zipfile
 ROOT = Path(__file__).resolve().parents[1]
-NAMES = ('voxel-chibi-character', 'character-sheet-to-voxel', 'ak-model-upload', 'ak-model-download', 'ak-model-batch-import', 'chibi-character-sheet')
+NAMES = ('character-modeler', 'character-sheet', 'character-pipeline', 'voxel-chibi-character', 'chibi-character-sheet', 'character-sheet-to-voxel')
 DEFAULT = NAMES
 EXCLUDED = {'__pycache__', 'node_modules', '.git', 'settings.local.json'}
 def package(name, dest):
@@ -40,7 +40,7 @@ def main():
     current = {r['file']: r for r in reports}
     for row in old:
         p = args.output / row['file']
-        if p.name not in current and p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest() == row['sha256']: current[p.name] = row
+        if row['file'].removesuffix('.zip') in NAMES and p.name not in current and p.is_file() and hashlib.sha256(p.read_bytes()).hexdigest() == row['sha256']: current[p.name] = row
     rows = sorted(current.values(), key=lambda r:r['file'])
     index.write_text(json.dumps({'packages': rows}, indent=2) + '\n', encoding='utf8', newline='\n')
     (args.output / 'SHA256SUMS').write_text(''.join(f"{r['sha256']}  {r['file']}\n" for r in rows), encoding='utf8', newline='\n')

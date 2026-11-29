@@ -1,11 +1,12 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { copyDirSync } from './fs-copy.mjs';
 
 export function installMenuActions(project) {
   const character = path.join(project, 'character');
-  fs.cpSync(fileURLToPath(new URL('../assets/menu-actions/', import.meta.url)),
-    path.join(character, 'menu-actions'), { recursive: true });
+  copyDirSync(fileURLToPath(new URL('../assets/menu-actions/', import.meta.url)),
+    path.join(character, 'menu-actions'));
 
   function patch(file, edits) {
     const target = path.join(character, file);

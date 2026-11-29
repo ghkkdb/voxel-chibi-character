@@ -1,0 +1,66 @@
+{
+  "id": "clay-artisan",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "mode": "rigged",
+  "usedBaseMaster": false,
+  "staticGlb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\clay-artisan.glb",
+  "renders": {
+    "turnaroundViews": [
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\front.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\back.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\right.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\left.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\three_left.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\three_right.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\top.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\bottom.png"
+    ],
+    "closeupViews": [
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\closeup_face.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\closeup_collar.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\closeup_hands.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\closeup_back_waist.png",
+      "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\closeup_boots.png"
+    ],
+    "turnaroundSheet": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\turnaround-8view.png",
+    "closeupsSheet": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\renders\\closeups-sheet.png"
+  },
+  "riggedGlb": "D:\\Desktop\\gitPro\\建模测试\\voxel-chibi-character\\examples\\clay-artisan\\output\\clay-artisan-rigged.glb",
+  "rigInfo": {
+    "bones": [
+      "root",
+      "hips",
+      "spine",
+      "chest",
+      "neck",
+      "head",
+      "hair_back_L",
+      "hair_back_R",
+      "shoulder.L",
+      "upper_arm.L",
+      "forearm.L",
+      "hand.L",
+      "shoulder.R",
+      "upper_arm.R",
+      "forearm.R",
+      "hand.R",
+      "thigh.L",
+      "shin.L",
+      "foot.L",
+      "thigh.R",
+      "shin.R",
+      "foot.R",
+      "bow_L",
+      "bow_R"
+    ],
+    "boneCount": 24,
+    "vertices": 7820,
+    "maxWeightError": 2.220446049250313e-16,
+    "clips": [
+      "Idle",
+      "Rig_Test"
+    ],
+    "hipToKnee": 0.09642400000000004
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "多风格设定图生成"
+  short_description: "按目标风格生成四视图或八视图设定图与统一 design-handoff.json"
+  default_prompt: "使用 $character-sheet，按目标风格（clay-chibi 或 voxel-chibi）把角色原画转为标准多视图设定。"

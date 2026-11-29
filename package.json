@@ -7,8 +7,17 @@
     "build:moss": "node scripts/build-moss.mjs",
     "build:rose": "node scripts/build-moss.mjs rose-coat",
     "build:blue-ribbon": "node scripts/build-moss.mjs blue-ribbon",
+    "build:clay-base": "python -X utf8 backends/blender-bpy/runner.py --script backends/blender-bpy/pipeline/build_base_master.py",
+    "build:clay-artisan": "python -X utf8 backends/blender-bpy/runner.py --project examples/clay-artisan --mode rigged --render-views",
+    "build:clay-minimal": "python -X utf8 backends/blender-bpy/runner.py --project examples/clay-minimal --mode rigged --render-views",
+    "check:blender": "python -X utf8 backends/blender-bpy/runner.py --check",
+    "scaffold": "node scripts/scaffold-character.mjs",
+    "validate:glb": "node core/validation/validate-glb-contract.mjs",
     "test": "node scripts/verify-examples.mjs",
-    "test:accessories": "node --test skills/voxel-chibi-character/assets/accessory-kit/test-accessory-kit.mjs && node scripts/verify-accessories.mjs"
+    "test:accessories": "node --test skills/voxel-chibi-character/assets/accessory-kit/test-accessory-kit.mjs && node scripts/verify-accessories.mjs",
+    "test:core": "node core/validation/test-core.mjs",
+    "test:blender-unit": "python -X utf8 -m unittest discover -s backends/blender-bpy/tests -p \"test_*.py\" -v",
+    "test:all": "npm test && npm run test:accessories && npm run test:core && npm run test:blender-unit"
   },
   "dependencies": {
     "three": "0.180.0"

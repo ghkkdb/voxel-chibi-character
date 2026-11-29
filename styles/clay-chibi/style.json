@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "clay-chibi",
+  "displayName": "温润粘土 Q 版 (Warm Matte Clay Chibi)",
+  "backend": "blender-bpy",
+  "renderProfile": "clay-matte",
+  "expressionDriver": "morph-target",
+  "fallbackExpressionDriver": "uv-atlas",
+  "turnaroundViews": 8,
+  "skeletonContract": "core/contracts/skeleton-contract.json",
+  "baseline": "styles/clay-chibi/assets/clay-chibi-baseline.json",
+  "baseMaster": "styles/clay-chibi/assets/base-master.blend",
+  "masterImage": "styles/clay-chibi/assets/style-master.jpg",
+  "rulesDir": "styles/clay-chibi/rules",
+  "budgets": {
+    "targetTriangles": [6000, 18000],
+    "maxTriangles": 25000,
+    "maxGlbBytes": 8388608,
+    "maxMaterials": 14
+  },
+  "examples": [
+    "examples/clay-artisan",
+    "examples/clay-minimal"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "多风格 3D 角色建模"
+  short_description: "按 styleId 路由至 blender-bpy 或体素后端，完成建模、绑骨、特写验收与离线游乐场打包"
+  default_prompt: "使用 $character-modeler，先锁定风格包（如 clay-chibi 或 voxel-chibi），根据参考图构建并验收 3D 角色。"

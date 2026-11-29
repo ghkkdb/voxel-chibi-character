@@ -1,0 +1,36 @@
+{
+  "bones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "hair_back_L",
+    "hair_back_R",
+    "shoulder.L",
+    "upper_arm.L",
+    "forearm.L",
+    "hand.L",
+    "shoulder.R",
+    "upper_arm.R",
+    "forearm.R",
+    "hand.R",
+    "thigh.L",
+    "shin.L",
+    "foot.L",
+    "thigh.R",
+    "shin.R",
+    "foot.R",
+    "bow_L",
+    "bow_R"
+  ],
+  "boneCount": 24,
+  "vertices": 7820,
+  "maxWeightError": 2.220446049250313e-16,
+  "clips": [
+    "Idle",
+    "Rig_Test"
+  ],
+  "hipToKnee": 0.09642400000000004
+}

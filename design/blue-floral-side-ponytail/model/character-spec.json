@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 2,
+  "id": "blue-floral-side-ponytail",
+  "label": "浅蓝碎花 · 侧马尾",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "styleBaseline": "clay-chibi-default",
+  "renderProfile": "clay-matte",
+  "reference": {
+    "turnaround": "../turnaround-8view.png",
+    "handoff": "../design-handoff.json"
+  },
+  "identityFeatures": [
+    "近中分的炭黑发顶，以宽圆软陶发束组织头顶体积。",
+    "左右各一缕贴颊细鬓发。",
+    "角色右耳后唯一一束低侧马尾，从扎点向后绕过肩，沿右侧背部垂落至腰线附近。",
+    "马尾根部用象牙白大布结，同一侧始终可追溯。",
+    "深茶棕眼睛、淡桃腮红与暖陶化的轻微闭口笑。",
+    "浅冰蓝碎花吊带上衣，保留雾蓝小花、灰绿叶和稀疏留白。",
+    "奶白扇贝花边、肩顶细带小结及宽松下摆轮廓。"
+  ],
+  "partStructure": [
+    {
+      "part": "右后低马尾",
+      "placement": "右耳后低扎、从肩后沿背部垂下",
+      "motion": "hair_ponytail_R"
+    },
+    {
+      "part": "宽松碎花上衣",
+      "placement": "短裤外层",
+      "details": "象牙白领边、四扣窄门襟、浅蓝肩带"
+    },
+    {
+      "part": "短裤与浅蓝圆头鞋",
+      "placement": "素浅蓝短裤略露，裸踝，鞋底有浅横纹"
+    }
+  ],
+  "palette": {
+    "hairBase": "#302926",
+    "hairRaisedPlanes": "#51433C",
+    "iris": "#5C3927",
+    "skin": "#EBC0A0",
+    "blush": "#DB997D",
+    "lip": "#B87364",
+    "topBase": "#E7EDEF",
+    "laceAndHairBow": "#F1E7D5",
+    "floralBlue": "#849DB0",
+    "foliage": "#879A8C",
+    "tieAndButtons": "#A8B8C5",
+    "shorts": "#BBC7D0",
+    "shoeUpper": "#A4AFBD",
+    "outsole": "#D3BD9E",
+    "studioBackground": "#F2EBE1"
+  },
+  "scopeReview": {
+    "kept": [
+      "象牙白发结",
+      "细肩带系结"
+    ],
+    "excluded": [
+      "木椅",
+      "桌子",
+      "窗户",
+      "桌面书本",
+      "桌面玻璃器皿",
+      "室内背景"
+    ],
+    "explicitlyRequestedProps": [],
+    "basis": "采用已认可的设定图及马尾后置批注。"
+  },
+  "revisionState": {
+    "schemaVersion": 1,
+    "currentModel": "output/blue-floral-side-ponytail-rigged.glb",
+    "adoptedModel": null,
+    "requirements": [
+      "从 base-master.blend 暖陶素体与既有骨架开始建模。",
+      "低侧马尾扎在角色自身右耳后，尾束垂在肩背后，并落在手臂后方。五处设定图批注均按此修正。",
+      "马尾添加基础二次动态，并交付轻量动态成品及离线游乐场。"
+    ],
+    "decisions": [
+      {
+        "status": "accepted",
+        "detail": "以现有八视图作为造型基准，并优先执行用户的马尾后置纠正。"
+      },
+      {
+        "status": "implemented",
+        "detail": "保留正面门襟四扣，后领采用连续包边。"
+      }
+    ],
+    "openIssues": [],
+    "lastCheck": {
+      "status": "passed",
+      "report": "output/validation.json",
+      "scope": "Blender 4.2.23 实际渲染、绑骨 GLB 契约、断网游乐场马尾动态及单角色表情预览。"
+    }
+  },
+  "iteration": {
+    "changed": [
+      "建立角色首版模型",
+      "将马尾移到肩背后并加弹簧骨"
+    ],
+    "preserved": [
+      "暖陶母版",
+      "已认可的角色、配色与服装设定"
+    ],
+    "affected": [
+      "头发",
+      "服装",
+      "角色绑骨",
+      "离线游乐场"
+    ]
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "verified"
+  },
+  "expressions": {
+    "driver": "morph-target",
+    "template": "clay-chibi-default",
+    "default": "Normal",
+    "autoBlink": true,
+    "targetMesh": "Face_Features",
+    "bakedInGlb": true
+  },
+  "dynamics": {
+    "mode": "lightweight",
+    "requiredByDefault": true,
+    "selected": [
+      "hair_ponytail_R"
+    ],
+    "omitted": [
+      "其它服饰和发束保持随骨运动"
+    ]
+  },
+  "standardPhysics": {
+    "version": 1,
+    "bones": [
+      {
+        "name": "hair_ponytail_R",
+        "stiffness": 78.0,
+        "damping": 10.0,
+        "maxAngle": 0.12
+      }
+    ]
+  },
+  "menuActions": false,
+  "limitations": [
+    "马尾由离线游乐场运行时的限角弹簧驱动。"
+  ],
+  "baseMaster": "styles/clay-chibi/assets/base-master.blend"
+}

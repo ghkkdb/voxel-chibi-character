@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {copyDirSync} from './fs-copy.mjs';
 import {installAccessorySupport} from './accessory-scaffold.mjs';
 import {installMenuActions} from './menu-scaffold.mjs';
 const [target,id,label,port='4192',mode,...extra]=process.argv.slice(2),template='silver-wolf',preview=mode==='--preview',menuActions=mode==='--menu-actions';
@@ -23,11 +24,11 @@ installAccessorySupport(out);
 if(menuActions)installMenuActions(out);
 // A single source template works locally or in a downloaded Drive skill folder.
 // Bundle only the Three.js modules used by this workflow; no network install needed.
-fs.cpSync(fileURLToPath(new URL('../assets/dependencies/three/',import.meta.url)),path.join(out,'node_modules/three'),{recursive:true});
+copyDirSync(fileURLToPath(new URL('../assets/dependencies/three/',import.meta.url)),path.join(out,'node_modules/three'));
 fs.mkdirSync(path.join(out,'scripts'),{recursive:true});
 fs.copyFileSync(fileURLToPath(new URL('./build_html.py',import.meta.url)),path.join(out,'scripts/build_html.py'));
 fs.writeFileSync(path.join(out,'character-spec.json'),JSON.stringify({id,label,styleBaseline:'silver-wolf-refined-dynamics',template,reference:null,identityFeatures:[],partStructure:[],revisionState:{schemaVersion:1,currentModel:null,adoptedModel:null,requirements:[],decisions:[],openIssues:[],lastCheck:null},iteration:{changed:[],preserved:[],affected:[]},delivery:{mode:preview?'preview':'final',status:preview?'appearance-preview':'pending'},expressions:{template:'v5-eight-neutral-blink',default:'Normal',autoBlink:!preview,...(preview?{status:'Deferred for this appearance preview; adapt expressions and enable blinking when continuing final delivery.'}:{}),paletteSource:'character/model.mjs palette.iris',runtime:'character/expressions.mjs',bakedInGlb:false},accessories:{version:1,palette:{},anchors:{},bones:[],dynamics:[],parts:[]},sleeveDesign:'review-reference',dynamics:{requiredByDefault:!preview,optOut:'Only explicit user request for static/no animation',selected:[],omitted:[],targetCategories:[2,3],targetAddedBones:[4,8],requiredDelivery:preview?[]:['Basic animation','Character-appropriate secondary motion','Working runtime preview','Motion and settling validation'],status:preview?'Deferred only for this appearance preview, not a permanent static preference. Restore the normal requested dynamics and validation when continuing final delivery.':'Full 43-bone reference copied; choose appropriate parts and adapt bindings/runtime/tests. Empty selection is unfinished, not permission to omit secondary motion.'},limitations:['Template copied; character geometry not yet customized',...(preview?['Appearance preview only; rigging, expressions, dynamics and final acceptance are deferred.']:[]),'Runtime secondary motion is not baked into GLB']},null,2));
 console.log(JSON.stringify({project:out,preview:'http://localhost:'+port+'/character/'+(preview?'index.html':'rig.html'),next:preview?'Customize model geometry, npm run build for the static GLB, npm start and inspect front/side/back model views. This is an unaccepted appearance preview; continuing final delivery requires restoring the normal build and adapting rigging, expressions, dynamics and validation.':'Customize geometry and bindings, npm run build, npm start; optional: python scripts/build_html.py --project . --output character.html'}));
 
-fs.cpSync(fileURLToPath(new URL('../assets/playground/',import.meta.url)),path.join(out,'assets/playground'),{recursive:true});
+copyDirSync(fileURLToPath(new URL('../assets/playground/',import.meta.url)),path.join(out,'assets/playground'));
 fs.copyFileSync(fileURLToPath(new URL('./build_playground.py',import.meta.url)),path.join(out,'scripts/build_playground.py'));

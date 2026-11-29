@@ -1,18 +1,36 @@
-# Silver Wolf Voxel Chibi Skill
+# Multi-Style Chibi Character Framework (`blender-bpy` + `voxel-chibi`)
 
-一组给 AI 编码助手（Codex 等支持 skill 的环境）使用的技能包：把一张角色图变成 Q 版四视图设定，再做成带骨骼、表情和头发/配件动态的低面数体素风 GLB 模型，并附可离线打开的 Three.js 预览页。
+一套给 AI 编码助手使用的多风格 3D 角色技能包框架：支持**可插拔风格包（`styles/`）**与**多建模后端（主力 `blender-bpy` 4.2 LTS 无头管线 + 兼容体素 `three-procedural` 管线）**，统一输出符合规范骨骼契约的 GLB 模型、多驱动表情、二次动态、多视角渲染验收图与可双击离线打开的 Three.js 游乐场。
+
+## 多风格架构概览
+
+| 层级 | 目录 | 职责 |
+| --- | --- | --- |
+| **通用核心契约与运行时** | [core/](core/) | 骨骼契约、材质渲染配置、Schema v2、三态表情驱动（Morph Target / UV Atlas / Overlay）、通用 GLB 预览器与纯 Node GLB 契约验收器 |
+| **主力建模后端（新增）** | [backends/blender-bpy/](backends/blender-bpy/) | Blender 4.2 LTS+ 无头脚本引擎：参数化素体、雕塑发束、服装与配饰套件、自动绑骨/动画烘焙、8 视图与局部特写棚拍 |
+| **风格隔离包** | [styles/clay-chibi/](styles/clay-chibi/) · [styles/voxel-chibi/](styles/voxel-chibi/) | 每个风格独立维护参考母版、比例基线、预算与造型红线，按 `styleId` 严格隔离加载 |
+| **多风格 AI 技能入口** | [character-sheet](skills/character-sheet/SKILL.md) · [character-modeler](skills/character-modeler/SKILL.md) · [character-pipeline](skills/character-pipeline/SKILL.md) | 分别负责风格化多视图出图、建模与验收、端到端一体化串联 |
+| **体素兼容入口（保留）** | [voxel-chibi-character](skills/voxel-chibi-character/SKILL.md) · [chibi-character-sheet](skills/chibi-character-sheet/SKILL.md) · [character-sheet-to-voxel](skills/character-sheet-to-voxel/SKILL.md) | 完整保留原有体素工作流、银灰母版与 3 个可运行示例 |
+
+- **新增首批非体素风格 `clay-chibi`（暖陶 Q 版）**：[暖陶工坊少年示例](examples/clay-artisan/README.md) · [Blender 4.2 LTS 安装与实测指南](docs/blender-setup.md) · [`clay-chibi` 8 视图与外部出图提示词规范](styles/clay-chibi/rules/sheet-generation.md)
+- **统一命令行**：
+  - 检查 Blender 环境：`npm run check:blender`
+  - 初始化新角色工程：`node scripts/scaffold-character.mjs <目录> <slug> <名称> 4192 --style clay-chibi`（体素风传 `--style voxel-chibi`）
+  - 运行全部离线自检：`npm run test:all`
 
 ## 可运行示例
 
-| 角色 | 文件与使用说明 | 重新构建 |
-| --- | --- | --- |
-| 苔汐 · Moss | [模型与离线预览](examples/moss-courier/README.md) | `npm run build:moss` |
-| 粉绒外套 | [模型、三视图与离线预览](examples/rose-coat/README.md) | `npm run build:rose` |
-| 浅蓝花结 | [模型、三视图与离线预览](examples/blue-ribbon/README.md) | `npm run build:blue-ribbon` |
+| 角色 | 风格 / 后端 | 文件与使用说明 | 重新构建 |
+| --- | --- | --- | --- |
+| 极简黏土小人 | `clay-chibi` / `blender-bpy` | 基于 `base-master.blend` 母版的日常换装与游乐场示例：[源码](examples/clay-minimal/source/build_model.py) · [可操控游乐场](examples/clay-minimal/output/clay-minimal-playground.html) | `npm run build:clay-minimal`（需 Blender 4.2 LTS+） |
+| 暖陶工坊少年 | `clay-chibi` / `blender-bpy` | [配置、源码与构建指南](examples/clay-artisan/README.md) | `npm run build:clay-artisan`（需 Blender 4.2 LTS+） |
+| 苔汐 · Moss | `voxel-chibi` / `three-procedural` | [模型与离线预览](examples/moss-courier/README.md) | `npm run build:moss` |
+| 粉绒外套 | `voxel-chibi` / `three-procedural` | [模型、三视图与离线预览](examples/rose-coat/README.md) | `npm run build:rose` |
+| 浅蓝花结 | `voxel-chibi` / `three-procedural` | [模型、三视图与离线预览](examples/blue-ribbon/README.md) | `npm run build:blue-ribbon` |
 
 示例包含静态 GLB、骨骼 GLB 和可离线打开的专用预览。共用预设包含站立看菜单、坐下、坐下看菜单和双人餐桌边看菜单。正式脚手架加 `--menu-actions` 可为新角色接入这套动作及预览道具。[动作复用说明](skills/voxel-chibi-character/references/menu-actions.md)
 
-## 这是什么
+## 兼容体素技能入口
 
 | 你想做的事 | 用哪个技能 | 产出 |
 | --- | --- | --- |
@@ -73,19 +91,11 @@ node scripts/verify-examples.mjs
 
 建模入口只保留流程与默认范围，专题维护构造技术；动态模式与完整精修统一位于建模 skill，两个网页包各自可用。无文件/哈希能力的出图环境允许简版交接，不编造路径或校验值。默认道具过滤与最终实际产物验收仍独立执行。
 
-## 本地方舟可选流程与独立安装
+## 已归档的本地方舟辅助流程
 
-| 技能 | 职责 | 外部依赖与说明 |
-| --- | --- | --- |
-| [ak-model-upload](skills/ak-model-upload/README.md) | 资料库筛选、四视图准备、单图网页提交 | 本地方舟资料库、已登录 ChatGPT；缺图时才需要出图技能与图像工具 |
-| [ak-model-download](skills/ak-model-download/README.md) | 从原会话回收交付与下载记账 | batch-handoff.json、浏览器；不验模型或写入数据库 |
-| [ak-model-batch-import](skills/ak-model-batch-import/README.md) | 精确形态匹配、必要修订、Playground 集成及验收回写 | 指定 Playground/specialty 接口、Python、建模和浏览器工具 |
+原仓面向特定《明日方舟》本地资料库与特定网页工作流的 `ak-model-upload`、`ak-model-download`、`ak-model-batch-import` 三个技能已从活跃 `skills/` 与发布包中剥离并归档至 [archive/ak-workflows/](archive/ak-workflows/README.md)，通用多风格架构与体素流程均不依赖它们。
 
-三个辅助技能位于同仓 skills/，分别提供 ZIP；通用建模包不强制依赖它们。`character-sheet-to-voxel.zip` 是组合入口包，需要同时安装 `voxel-chibi-character`；其内置出图流程仍可单独工作，外部图像工具另备。
-
-在 [Releases](https://github.com/Douglath/voxel-chibi-character/releases) 下载所需 ZIP，解压后将顶层技能目录复制至 Codex skills 目录。升级前备份已修改文件，保留本机 `settings.local.json`。公开包只附通用路径说明，账号、个人路径、私密批次均不随包发布。各辅助包 README 列出配置字段、职责和能力限制。
-
-维护者可运行 `python scripts/package-skill.py ak-model-download` 只重建一个包，或不传名称构建六包。打包排除缓存、本地设置和 node_modules，固定 ZIP 时间戳，逐文件回读对比来源；校验和索引保留未重建但字节仍匹配的已有包。Windows 可用 `Get-FileHash <zip> -Algorithm SHA256` 与 `dist/SHA256SUMS` 对照。包内 bundled Three.js 是正式依赖，保留许可证。
+维护者可运行 `python -X utf8 scripts/package-skill.py character-modeler` 只重建一个包，或不传名称构建当前六份活跃技能包（`character-modeler`、`character-sheet`、`character-pipeline`、`voxel-chibi-character`、`chibi-character-sheet`、`character-sheet-to-voxel`）。打包排除缓存、本地设置和 node_modules，固定 ZIP 时间戳，逐文件回读对比来源；Windows 可用 `Get-FileHash <zip> -Algorithm SHA256` 与 `dist/SHA256SUMS` 对照。包内 bundled Three.js 是正式依赖，保留许可证。
 
 ## 四肢规则与已知边界
 

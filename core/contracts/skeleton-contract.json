@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "coordinates": {
+    "gltf": {
+      "up": "+Y",
+      "forward": "+Z",
+      "groundY": 0,
+      "groundToleranceRatio": 0.025,
+      "centerXToleranceRatio": 0.1
+    },
+    "blender": {
+      "up": "+Z",
+      "forward": "-Y",
+      "groundZ": 0,
+      "exportYup": true
+    }
+  },
+  "normalization": {
+    "stripPattern": "[._\\-\\s]",
+    "caseInsensitive": true
+  },
+  "requiredCanonicalBones": [
+    "root",
+    "hips",
+    "spine",
+    "chest",
+    "neck",
+    "head",
+    "shoulder.L",
+    "shoulder.R",
+    "upper_arm.L",
+    "upper_arm.R",
+    "forearm.L",
+    "forearm.R",
+    "hand.L",
+    "hand.R",
+    "thigh.L",
+    "thigh.R",
+    "shin.L",
+    "shin.R",
+    "foot.L",
+    "foot.R"
+  ],
+  "optionalSecondaryPrefixes": [
+    "hair_",
+    "side_hair_",
+    "outer_hair_",
+    "ear_",
+    "tail_",
+    "coat_",
+    "apron_",
+    "bow_",
+    "ribbon_",
+    "strap_",
+    "sleeve_soft_",
+    "chest_ribbon_",
+    "acc_"
+  ],
+  "skinning": {
+    "maxInfluencesPerVertex": 4,
+    "maxWeightSumError": 0.0001
+  },
+  "standardPhysicsBounds": {
+    "version": 1,
+    "maxBones": 128,
+    "stiffness": [10, 400],
+    "damping": [2, 60],
+    "maxAngle": [0.005, 0.6]
+  }
+}

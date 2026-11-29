@@ -1,0 +1,117 @@
+{
+  "characterId": "blue-floral-side-ponytail",
+  "deliveryMode": "lightweight",
+  "baseMaster": "styles/clay-chibi/assets/base-master.blend",
+  "usedBaseMaster": true,
+  "riggedSha256": "fc0a09846209bf57fb42a8b6157c7a8a829e80185b10e35729412d2fe35e515e",
+  "contract": {
+    "pass": true,
+    "file": "blue-floral-side-ponytail-rigged.glb",
+    "styleId": "clay-chibi",
+    "mode": "rigged",
+    "bytes": 949896,
+    "triangles": 23286,
+    "vertices": 12870,
+    "meshes": 45,
+    "primitives": 49,
+    "materials": 12,
+    "textures": 1,
+    "skins": 1,
+    "joints": 21,
+    "animations": [
+      "Idle",
+      "Rig_Test"
+    ],
+    "morphTargets": [
+      "blink",
+      "closed",
+      "happy",
+      "angry",
+      "sad",
+      "surprised"
+    ],
+    "maxWeightError": 1.2759119272232056e-07,
+    "bounds": {
+      "min": [
+        -0.39430251717567444,
+        0,
+        -0.3344876170158386
+      ],
+      "max": [
+        0.39430251717567444,
+        1.1523902416229248,
+        0.21824906766414642
+      ],
+      "size": [
+        0.7886050343513489,
+        1.1523902416229248,
+        0.552736684679985
+      ]
+    },
+    "warnings": [],
+    "errors": []
+  },
+  "browser": {
+    "model": "浅蓝碎花 · 侧马尾",
+    "mode": "single",
+    "physicsKind": "standard",
+    "hairBone": "hair_ponytail_R",
+    "parentBone": "head",
+    "ponytailMeshes": 2,
+    "springPeak": 0.03543652272706904,
+    "settled": 0.0005334268787295073,
+    "reset": 0,
+    "finite": true,
+    "clearance": {
+      "bind": {
+        "nearestSample": 0.1300937057376725,
+        "withFrontProjectionOverlap": 0.14000898371919202
+      },
+      "idle": {
+        "nearestSample": 0.12994545517172748,
+        "withFrontProjectionOverlap": 0.14809372000122917
+      },
+      "walk": {
+        "nearestSample": 0.07524767400255516,
+        "withFrontProjectionOverlap": 0.07927340596425647
+      },
+      "run": {
+        "nearestSample": 0.04391800452350554,
+        "withFrontProjectionOverlap": 0.039474900349680736
+      },
+      "wave": {
+        "nearestSample": 0.1170301685803343,
+        "withFrontProjectionOverlap": 0.12347992777939056
+      },
+      "clip:Rig_Test": {
+        "nearestSample": 0.10575810555601371,
+        "withFrontProjectionOverlap": 0.1285228312752578
+      }
+    },
+    "clips": [
+      "Idle",
+      "Rig_Test"
+    ],
+    "triangles": 23286,
+    "viewer": {
+      "expressionDriver": "morph-target",
+      "targets": [
+        "blink",
+        "closed",
+        "happy",
+        "angry",
+        "sad",
+        "surprised"
+      ],
+      "selected": "Happy"
+    },
+    "externalRequests": 0,
+    "uncaughtErrors": 0
+  },
+  "samplingScope": "对绑定、待机、走路、跑步、挥手、Rig_Test 各推进 160 个 1/120 秒步，每 10 步采样右臂及马尾的蒙皮顶点。深度以模型米为单位，适用于采样姿势的前视投影重合区域。",
+  "visualReview": [
+    "核对 Blender 实际输出的八视图和局部特写，检查前后遮挡、领口与衣片、鞋履闭合。",
+    "离线游乐场角色物理已加载，扰动后出现有限摆幅并收敛，关闭物理可复位。",
+    "单角色离线预览已载入六个形态键，已切换开心表情。"
+  ]
+}

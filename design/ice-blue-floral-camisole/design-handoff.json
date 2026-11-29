@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 2,
+  "styleId": "clay-chibi",
+  "characterId": "ice-blue-floral-camisole",
+  "displayName": "浅冰蓝碎花 · 侧马尾少女",
+  "sourceImage": "media_1795943099426_3f736619.jpg",
+  "sourceImageNote": "用户本次上传原画（半身坐姿）。所有左右方位均以角色自身坐标系为准（如正视图/俯视图/仰视图中角色右侧对应画面左侧；背视图中角色右侧对应画面右侧）。",
+  "sheetImage": "turnaround-8view.png",
+  "conceptImage": "clay-concept.png",
+  "sheetViews": [
+    "正面",
+    "背面",
+    "右侧面",
+    "左侧面",
+    "右前四分之三",
+    "左前四分之三",
+    "正俯视",
+    "正仰视"
+  ],
+  "identityAnchors": [
+    "2.45–2.55 头身温润哑光软陶盲盒比例，对称 38°–42° 自然 A-pose，每只手可见 5 根圆润短指、双手空置。",
+    "简约软陶娃娃五官：深棕椭圆豆豆眼、短弯眉、小圆鼻豆、桃杏色椭圆腮红与轻柔闭口微笑。",
+    "炭黑色雕塑感宽圆发束，近中分拱形发顶，双颊两侧各一缕贴颊短碎发，后脑顺滑收拢至右耳后扎点。",
+    "仅角色右耳后单侧一束低侧马尾，发根佩戴一只饱满象牙白褶皱布艺大肠发圈；马尾向前绕过右肩垂落于右胸前至腰上高度（不挂在背心正中）。",
+    "浅冰蓝底色宽松吊带娃娃衫，散落克制稀疏的雾蓝五瓣小碎花与灰豆绿小叶，留白充足，下摆前中呈圆弧浅开衩。",
+    "前领口一圈宽幅奶白扇贝镂孔花边，接前中窄门襟与 4 颗浅冰蓝小圆扣（花边中央 1 颗 + 门襟 3 颗），双肩顶各系一只浅冰蓝细带蝴蝶结。",
+    "原画裁切处补全为同色系浅雾蓝素色宽松短裤、裸踝与雾蓝单横带圆头玛丽珍平底鞋（暖燕麦米色加厚防滑横纹鞋底）。"
+  ],
+  "palette": {
+    "skin": "#F3D5C1",
+    "blush": "#E69780",
+    "lip": "#B86A62",
+    "eye": "#35231A",
+    "brow": "#4A352A",
+    "hairBase": "#282423",
+    "hairHighlight": "#433B38",
+    "scrunchieIvory": "#F4EEE3",
+    "camisoleBase": "#E4EDF2",
+    "floralBlue": "#7B9AB5",
+    "floralBlueDeep": "#5E7F9E",
+    "foliageGreen": "#8EA296",
+    "necklineLace": "#F2ECE0",
+    "strapRibbon": "#DCE6EE",
+    "button": "#D7E2E9",
+    "shorts": "#B9CAD6",
+    "shoeUpper": "#92A8BA",
+    "shoeSole": "#D6C5AE",
+    "studioBackground": "#F2EBE1"
+  },
+  "paletteNote": "基于 clay-chibi 哑光软陶（roughness 0.72–0.85, metallic 0.0）规范与原画冷调浅冰蓝底色校准；在 #F2EBE1 暖米灰棚拍灯下仍保持清透冷调浅冰蓝，避免偏成暖白。",
+  "hairGroups": [
+    {
+      "part": "发顶与后脑包覆层",
+      "structure": "炭黑近中分拱形发顶，以厚实圆润的锥形软陶发束排布（无细碎发丝），后脑发块自上而下向角色右耳后单侧扎点顺滑收拢。",
+      "modelingNote": "建模时以 build_hair_cap 封闭颅顶与后脑，发束采用 Solidify/曲线放样实体团块并加柔和倒角，确保俯视与背面无头皮空洞。"
+    },
+    {
+      "part": "双颊贴脸鬓发",
+      "structure": "左右太阳穴前各一缕短弯贴颊碎发，发梢微收尖贴靠双颊外缘，不遮挡豆豆眼与眉毛。",
+      "modelingNote": "贴合面部两侧，与面部保持轻微层次间距，避免穿插脸颊。"
+    },
+    {
+      "part": "右侧单侧低马尾与象牙白大肠发圈",
+      "structure": "扎点严格位于角色右耳后下方（正视图/俯视图/仰视图在画面左侧，背视图在画面右侧），由一只饱满褶皱感的象牙白布艺大肠发圈固定；粗圆发尾自右耳后向前绕过右肩、贴右胸前垂落至上腰线高度，与右臂 A-pose 留出清晰空隙。",
+      "modelingNote": "预留二次动态骨骼链 hair_ponytail（根部锚定 head/右侧扎点，末端通过渐变 vertex_groups 控制轻微随动，避开右肩与右胸前穿模）；大肠发圈做圆环褶皱厚片实体。"
+    }
+  ],
+  "garmentLayers": [
+    {
+      "part": "浅冰蓝碎花吊带娃娃衫（主体）",
+      "structure": "清透浅冰蓝底布，散落雾蓝小花簇（#7B9AB5 / #5E7F9E）与灰豆绿小叶（#8EA296），保持大面积浅冰蓝留白；领下有轻微立体抓褶，衣身向腰摆呈微张 A 字形，前片下摆中央为圆角浅开衩。",
+      "basis": "原画正面可见浅冰蓝碎花、宽松 A 字版型、领下褶皱及前摆浅叠/开衩轮廓。"
+    },
+    {
+      "part": "领口扇贝花边与前中门襟",
+      "structure": "前领口沿浅弧分布一圈奶白扇贝镂孔钩编花边；中央一道窄垂直门襟，配置 4 颗浅冰蓝小圆扣（最上方 1 颗位于花边中央 + 下方门襟 3 颗）。",
+      "basis": "原画可见领口米白花边与前中门襟纽扣；设定中统一规整为 4 颗清晰可读的圆润软陶纽扣。"
+    },
+    {
+      "part": "双肩细带与肩顶蝴蝶结",
+      "structure": "浅冰蓝细扁肩带前后连接领口，双侧肩顶各系一只小巧工整的同色系系带蝴蝶结与短垂尾。",
+      "basis": "原画左侧肩顶（角色自身左肩）清晰可见细带蝴蝶结，被马尾遮挡的右肩按对称结构补全。"
+    },
+    {
+      "part": "背面领口与连贯后摆",
+      "structure": "沿用同款浅冰蓝碎花布料，后领平缓略呈浅弧并包覆细窄奶白花边，双侧肩带稳固连接后领边缘；后下摆连续封闭无开衩，背面无纽扣。",
+      "basis": "原画未展示背面，属结构推定；已在 8 视图第 2 格确认无多余背扣且后摆连贯。"
+    },
+    {
+      "part": "浅雾蓝宽松短裤",
+      "structure": "纯色低饱和浅雾蓝休闲短裤，裤脚略宽且仅在下摆圆弧下方露出一小截，仰视图内侧完全封闭。",
+      "basis": "原画底部裁切，属下装补全。"
+    },
+    {
+      "part": "雾蓝玛丽珍平底鞋",
+      "structure": "裸踝穿戴，圆头饱满平底玛丽珍鞋面配单道横扣带；暖燕麦米色加厚平底外底，仰视图呈现整齐简化的平行防滑横纹并踩实地面。",
+      "basis": "原画未展示鞋履与鞋底，属整体造型风格匹配补全。"
+    }
+  ],
+  "keptProps": [
+    "象牙白褶皱布艺大肠发圈（右侧低马尾发根）",
+    "双侧肩顶细带蝴蝶结"
+  ],
+  "excludedProps": [
+    "雕花木椅",
+    "木桌",
+    "玻璃柠檬水瓶",
+    "桌面物品/书本",
+    "窗格与窗外绿景",
+    "室内背景"
+  ],
+  "explicitlyRequestedProps": [],
+  "inferredParts": [
+    "被右侧低马尾略微遮挡的右肩细带蝴蝶结按左肩对称结构补全。",
+    "背面设计为平缓细花边后领与连续封闭碎花 A 字后摆，背面无门襟、无纽扣、无开衩。",
+    "前中门襟统一整理为 4 颗浅冰蓝小圆扣及下摆圆弧浅开衩。",
+    "原画下半身裁切区域暂补全为：纯色浅雾蓝宽松短裤（微露裤脚）、裸踝及雾蓝单横带圆头玛丽珍平底鞋配暖燕麦米色横纹平底。",
+    "三维姿态按 clay-chibi 规范设为对称 38°–42° A-pose，并将马尾设定为从右耳后绕过右肩前侧与手臂留出空隙，便于后续绑骨与防穿模。"
+  ],
+  "acceptanceStatus": "ready",
+  "reviewNotes": [
+    "已完成两阶段出图与 8 格逐项核对：版式严格为 4 列 × 2 行（4:3 比例），无分隔线、文字、边框或水印，第一行四正交视图头顶与脚底水平对齐。",
+    "关键不对称结构 8 格完全一致：象牙白褶皱发圈与粗黑低马尾始终单侧固定于角色右耳后（正面/俯视/仰视在画面左，背面在画面右，右侧面显著可见，左侧面仅远端边缘微露且近侧左耳干净无发圈），未出现双马尾或左右反转。",
+    "第二行第 5 格（右前 3/4，朝右）与第 6 格（左前 3/4，朝左）形成严格对向斜视；第 7 格正俯视与第 8 格正仰视结构完整封闭，鞋底平行防滑纹与封闭短裤内侧清晰。",
+    "第 2 格背面后领干净无多余纽扣，前门襟 4 颗纽扣、双肩蝴蝶结、A-pose 5 指圆润小手在各站立视角一致。",
+    "待用户确认项：① 马尾沿右肩前垂落（贴合原画）vs 改挂右背；② 补全下装/鞋履方案（浅雾蓝短裤 + 裸踝玛丽珍鞋，无长袜）；③ 背面平缓细花边无扣设计。",
+    "用户确认与建模补充指令（2026-11-29）：已认可设定图整体方向与补全下装/鞋履/背面推定；要求建模时将单侧低马尾改挂至角色右背侧，并为马尾接入基础物理（hair_ponytail_R），以轻量动态成品模式基于 base-master.blend 构建并打包离线游乐场。"
+  ],
+  "generation": {
+    "tool": "image-generator",
+    "prompts": [
+      {
+        "stage": "Stage 1 — 全身暖陶概念图 (clay-concept.png)",
+        "references": [
+          "media_1795943099426_3f736619.jpg",
+          "styles/clay-chibi/assets/style-master.jpg"
+        ],
+        "prompt": "Generate ONE full-body front-facing warm matte polymer clay chibi concept figure (~2.5 heads tall, symmetrical 38°–42° A-pose with empty 5-finger rounded hands) matching Reference 1 character identity and Reference 2 clay-chibi style/proportions/backdrop (#F2EBE1). Charcoal-black center-parted sculpted clay hair clumps, two short cheek tendrils, ONE single low side ponytail behind character's RIGHT ear (viewer's LEFT) with a puffy ivory ruffled scrunchie, ponytail draping forward over right shoulder onto front-right chest clear of right arm. Cool pale ice-blue floral babydoll camisole (#E4EDF2) with sparse dusty-blue flowers & sage-green leaves, cream scalloped crochet lace neckline, narrow 4-button front placket, rounded split front hem, thin pale-blue ribbon shoulder bows on both shoulders, inferred pale dusty-blue shorts peeking below hem, bare ankles, dusty-blue single-strap Mary Jane shoes with thick warm oatmeal-beige soles. No furniture, props, or text."
+      },
+      {
+        "stage": "Stage 2 — 4×2 八视图设定图 (turnaround-8view.png)",
+        "references": [
+          "design/ice-blue-floral-camisole/clay-concept.png",
+          "styles/clay-chibi/assets/style-master.jpg"
+        ],
+        "prompt": "Generate ONE clean 4:3 landscape 4-column by 2-row 8-view orthographic + 3D character turnaround sheet (Front, Back, Right Profile ->, Left Profile <-, Front-Right 3/4 ->, Front-Left 3/4 <-, Straight Top-Down, Straight Bottom-Up) strictly depicting Reference 1 clay-chibi doll across all 8 views and matching Reference 2 grid layout, camera angles, horizontal alignment, 5-finger A-pose hands, matte studio lighting, and #F2EBE1 backdrop with zero grid lines, borders, labels, or watermarks. Keep single ivory ruffled scrunchie and forward-draping ponytail strictly on character's RIGHT ear/shoulder across all 8 views, continuous unbroken floral back hem with narrow cream lace trim and NO back buttons, opposite 3/4 angles in panels 5 and 6, and clean grooved oatmeal-beige shoe soles with closed shorts hem in panel 8."
+      }
+    ]
+  }
+}

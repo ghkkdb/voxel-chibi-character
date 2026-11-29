@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 2,
+  "id": "ice-blue-floral-camisole",
+  "label": "浅冰蓝碎花 · 侧马尾少女",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "styleBaseline": "clay-chibi-hunyuan",
+  "renderProfile": "clay-matte",
+  "reference": {
+    "turnaround": "../turnaround-8view.png",
+    "concept": "../clay-concept.png",
+    "handoff": "../design-handoff.json",
+    "master": "../../../styles/clay-chibi/assets/base-master.blend",
+    "baseline": "../../../styles/clay-chibi/assets/clay-chibi-baseline.json"
+  },
+  "identityFeatures": [
+    "基于 styles/clay-chibi/assets/base-master.blend 雕塑素体：2.55 头身温润哑光软陶比例、无缝五指圆手、椭圆贴脸双耳与 6 表情 Morph Targets",
+    "炭黑近中分拱形雕塑发顶与双颊短贴脸碎发，单侧低马尾由角色右耳后象牙白褶皱大肠发圈束起，按用户要求改挂垂落于右背侧并接入 hair_ponytail_R 基础物理摆动",
+    "浅冰蓝底色宽松 A 字吊带娃娃衫，含程序化稀疏雾蓝碎花与灰豆绿小叶印花、宽幅奶白扇贝钩编领口花边、窄门襟 4 颗浅冰蓝小圆扣、双肩细带蝴蝶结及前中圆弧浅开衩",
+    "背面延续浅冰蓝碎花与细奶白花边平缓后领、连续封闭后摆（无背扣、无后开衩）",
+    "下装补全为同色系浅雾蓝宽松短裤、裸踝与雾蓝单横带圆头玛丽珍平底鞋（暖燕麦米色加厚防滑横纹平底，精准踩实 Z=0）"
+  ],
+  "partStructure": [
+    "Base_Body（母版素体，重着色肤色与完整权重）",
+    "Face_Features（母版豆豆眼/弯眉/腮红/微笑嘴 + 6 Morph Targets）",
+    "Hair_Crown（近中分拱形发顶 + 双颊贴脸鬓发 + 收拢后脑，刚性绑定 head）",
+    "Hair_Scrunchie（右耳后象牙白褶皱大肠发圈，刚性绑定 head）",
+    "Hair_Ponytail_R（右背侧低垂雕塑马尾，渐变权重绑定 head + hair_ponytail_R）",
+    "Shirt_Camisole（浅冰蓝碎花宽松 A 字吊带娃娃衫，DATA_TRANSFER 变形权重）",
+    "Shirt_Lace_Trim（前宽扇贝花边 + 后窄花边领圈）",
+    "Shirt_Placket_Buttons（前中窄门襟 + 4 颗圆润小纽扣）",
+    "Shirt_Strap_L / Shirt_Strap_R（双肩细扁吊带 + 肩顶小蝴蝶结）",
+    "Garment_Shorts（浅雾蓝宽松短裤，DATA_TRANSFER + 跨腿串权清理）",
+    "Garment_Shoe_L / Garment_Shoe_R（雾蓝圆头玛丽珍鞋面 + 暖燕麦米色防滑横纹平底，绑定 foot.L/R）",
+    "Garment_Shoe_Strap_L / Garment_Shoe_Strap_R（脚背单道玛丽珍横带，绑定 foot.L/R）"
+  ],
+  "palette": {
+    "skin": "#F3D5C1",
+    "blush": "#E69780",
+    "lip": "#B86A62",
+    "mouth": "#B86A62",
+    "eye": "#35231A",
+    "brow": "#4A352A",
+    "hairBase": "#282423",
+    "hairHighlight": "#433B38",
+    "scrunchieIvory": "#F4EEE3",
+    "camisoleBase": "#E4EDF2",
+    "floralBlue": "#7B9AB5",
+    "floralBlueDeep": "#5E7F9E",
+    "foliageGreen": "#8EA296",
+    "necklineLace": "#F2ECE0",
+    "strapRibbon": "#DCE6EE",
+    "button": "#D7E2E9",
+    "shorts": "#B9CAD6",
+    "shoeUpper": "#92A8BA",
+    "shoeSole": "#D6C5AE"
+  },
+  "scopeReview": {
+    "kept": [
+      "象牙白褶皱布艺大肠发圈（右耳后低马尾发根）",
+      "双侧肩顶细带蝴蝶结"
+    ],
+    "excluded": [
+      "雕花木椅",
+      "木桌",
+      "玻璃柠檬水瓶",
+      "桌面书本/杂物",
+      "窗格与窗外绿景",
+      "室内背景"
+    ],
+    "explicitlyRequestedProps": [],
+    "basis": "依据 design-handoff.json 与用户确认指令：保留穿戴发饰与肩带蝴蝶结，排除全部原画背景与家具；右耳后低侧马尾按用户补充要求改挂至右背侧并接入基础物理。"
+  },
+  "revisionState": {
+    "schemaVersion": 1,
+    "currentModel": "output/ice-blue-floral-camisole-rigged.glb",
+    "adoptedModel": "output/ice-blue-floral-camisole-rigged.glb",
+    "requirements": [
+      "基于 styles/clay-chibi/assets/base-master.blend 建模，保持 clay-chibi 暖陶哑光质感与 2.55 头身比例",
+      "单侧低马尾改挂至角色右背侧，保持象牙白大肠发圈与雕塑感发束",
+      "为右侧马尾配置基础物理（hair_ponytail_R）",
+      "做成轻量动态成品并打包离线单文件预览与离线游乐场 HTML"
+    ],
+    "decisions": [
+      "右耳后单侧低马尾改挂至右背侧（clear of back camisole & right A-pose arm）",
+      "补全浅雾蓝短裤 + 裸踝 + 雾蓝单横带玛丽珍鞋配暖燕麦米色防滑横纹平底",
+      "背面延续浅冰蓝碎花与细奶白花边平缓后领、连续无开衩后摆、无背扣"
+    ],
+    "openIssues": [],
+    "lastCheck": {
+      "date": "2026-11-29",
+      "contractPass": true,
+      "triangles": 24006,
+      "materials": 14,
+      "joints": 21,
+      "morphTargets": 6,
+      "physicsVerified": true,
+      "poseCheckPassed": true
+    }
+  },
+  "iteration": {
+    "changed": [
+      "完成 3 轮建模与多视图自检打磨（修正前领宽扇贝花边、优化太阳穴与耳后发盖、增强碎花辨识度、完成右背侧马尾与 hair_ponytail_R 物理绑定）",
+      "借鉴混元 3D 低模结构重构发型与肩带：Hair_Crown 改为单一连续辐射深V折痕发冠 + 双颊贴脸发丝 + 右前细碎S刘海，Hair_Ponytail_R 改为 6 槽连续旋扭水滴马尾并配 512px Mat_Hair 双贴图",
+      "修复肩带后背穿模：基于剔除头部的躯干 BVHTree 重构 16 点贴肤肩带（add_body_conforming_ribbon）并在 auto_rig 中屏蔽 Shirt_Strap_L/R 的 head 权重泄漏"
+    ],
+    "preserved": [
+      "base-master.blend 无缝素体与五指圆手权重",
+      "Face_Features 6 表情 Morph Targets"
+    ],
+    "affected": [
+      "output/ice-blue-floral-camisole.glb",
+      "output/ice-blue-floral-camisole-rigged.glb",
+      "output/ice-blue-floral-camisole.html",
+      "output/ice-blue-floral-camisole-playground.html"
+    ]
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "accepted"
+  },
+  "expressions": {
+    "driver": "morph-target",
+    "template": "clay-morph-6key",
+    "default": "Normal",
+    "autoBlink": true,
+    "targetMesh": "Face_Features",
+    "bakedInGlb": true
+  },
+  "dynamics": {
+    "mode": "lightweight",
+    "requiredByDefault": true,
+    "selected": [
+      "hair_ponytail_R"
+    ],
+    "omitted": []
+  },
+  "standardPhysics": {
+    "version": 1,
+    "bones": [
+      {
+        "name": "hair_ponytail_R",
+        "stiffness": 65.0,
+        "damping": 9.5,
+        "maxAngle": 0.28
+      }
+    ]
+  },
+  "menuActions": false,
+  "limitations": [
+    "Requires Blender 4.2 LTS+ and styles/clay-chibi/assets/base-master.blend to build GLBs and turnaround renders.",
+    "Runtime secondary ponytail spring driven by core/runtime/standard-physics.mjs."
+  ]
+}

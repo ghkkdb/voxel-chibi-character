@@ -1,12 +1,12 @@
 {
   "pass": true,
-  "createdAt": "2026-11-25T05:57:49.962Z",
+  "createdAt": "2026-11-29T11:41:44.200Z",
   "results": [
     {
       "name": "technical-kit",
-      "project": ".smoke/accessories/1795586267415/technical-kit",
+      "project": ".smoke/accessories/1795952502872/technical-kit",
       "preview": "http://localhost:4237/character/rig.html",
-      "glb": ".smoke/accessories/1795586267415/technical-kit/character/technical-kit-rigged.glb",
+      "glb": ".smoke/accessories/1795952502872/technical-kit/character/technical-kit-rigged.glb",
       "sha256": "4feca8f2ca3461d56882eb1a9c4aa005fe4a08039fbc0584108e5cfdb49b0b1c",
       "parts": 17,
       "bones": 46,
@@ -47,9 +47,9 @@
     },
     {
       "name": "wrist-kit",
-      "project": ".smoke/accessories/1795586267415/wrist-kit",
+      "project": ".smoke/accessories/1795952502872/wrist-kit",
       "preview": "http://localhost:4238/character/rig.html",
-      "glb": ".smoke/accessories/1795586267415/wrist-kit/character/wrist-kit-rigged.glb",
+      "glb": ".smoke/accessories/1795952502872/wrist-kit/character/wrist-kit-rigged.glb",
       "sha256": "1cd5b706daf4825e40236bdf374410e8949a64cd9a572b73ac5c1c9646012380",
       "parts": 3,
       "bones": 43,

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "voxel-chibi",
+  "displayName": "体素 Q 版风格 (Voxel Chibi)",
+  "backend": "three-procedural",
+  "renderProfile": "voxel-flat",
+  "expressionDriver": "overlay",
+  "turnaroundViews": 4,
+  "skeletonContract": "core/contracts/skeleton-contract.json",
+  "legacySkill": "skills/voxel-chibi-character",
+  "baseline": "skills/voxel-chibi-character/assets/silver-wolf-refined-dynamics/character-baseline.mjs",
+  "budgets": {
+    "targetTriangles": [1200, 6000],
+    "maxTriangles": 12000,
+    "maxGlbBytes": 4194304,
+    "maxMaterials": 2
+  },
+  "examples": [
+    "examples/moss-courier",
+    "examples/rose-coat",
+    "examples/blue-ribbon"
+  ]
+}

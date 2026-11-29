@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "id": "ice-blue-floral-camisole-hunyuan",
+  "label": "浅冰蓝碎花 · 混元3D绑骨版",
+  "styleId": "clay-chibi",
+  "backend": "blender-bpy",
+  "renderProfile": "clay-matte",
+  "sourceGlb": "d:\\Downloads\\20261129180324_253656a0.glb",
+  "identityFeatures": [
+    "基于用户混元 3D 低模网格无缝焊接 UV 接缝并重对称校准 X 中轴线与地面 Z=0",
+    "保留原版 4K 烘焙转 2K 清晰 PBR 纹理（BaseColor / MetallicRoughness / Normal）与完整裙身碎花、发冠折痕、五指细节",
+    "接入标准 20 根 Q 版人形骨骼 Character_Rig（root/hips/spine/chest/neck/head + 对称双臂双腿）及 Idle/Rig_Test 动作",
+    "执行裙臂隔离、跨腿清权、纯头骨刚性及右胸前贴身低马尾保护，防止摆臂或转头撕裂网格"
+  ],
+  "revisionState": {
+    "schemaVersion": 1,
+    "currentModel": "output/ice-blue-floral-camisole-hunyuan-rigged.glb",
+    "adoptedModel": "output/ice-blue-floral-camisole-hunyuan-rigged.glb",
+    "lastCheck": {
+      "date": "2026-11-29",
+      "contractPass": true,
+      "triangles": 24500,
+      "materials": 1,
+      "joints": 20,
+      "morphTargets": 0,
+      "physicsVerified": false,
+      "poseCheckPassed": true
+    }
+  },
+  "delivery": {
+    "mode": "final",
+    "status": "accepted"
+  },
+  "expressions": {
+    "driver": "none",
+    "template": "none",
+    "default": "Normal",
+    "autoBlink": false,
+    "bakedInGlb": false
+  },
+  "dynamics": {
+    "mode": "lightweight",
+    "requiredByDefault": false,
+    "selected": [],
+    "omitted": [
+      "hair_ponytail_R (physically fused to front-right chest/shoulder in Hunyuan single-mesh scan; weighted cleanly to chest/neck/head to prevent tearing)"
+    ]
+  },
+  "standardPhysics": {
+    "version": 1,
+    "bones": []
+  },
+  "menuActions": false
+}
